@@ -1,0 +1,25 @@
+{
+  "name": "cv",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/thypolen2-droid/polen-thy-resume.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/thypolen2-droid/polen-thy-resume/issues"
+  },
+  "homepage": "https://github.com/thypolen2-droid/polen-thy-resume#readme",
+  "dependencies": {
+    "docx": "^9.6.0",
+    "puppeteer": "^24.37.5"
+  }
+}
